@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import Nav from './component/nav'
+import Nav from './component/Nav'
 import Categories from './component/Categories'
 import ImageSec from './component/ImageSec'
 import Recommended from './component/Recommended'
